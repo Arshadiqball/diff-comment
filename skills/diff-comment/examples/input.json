@@ -1,0 +1,9 @@
+{
+  "diff": "total = sum(line.amount for line in lines)",
+  "comments": [
+    {
+      "quote": "total = sum(line.amount for line in lines)",
+      "comment": "Good. This is the number we should store."
+    }
+  ]
+}
